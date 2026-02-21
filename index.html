@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #4a90e2;
+            color: white;
+            text-align: center;
+            padding: 50px 0;
+        }
+
+        nav {
+            background: #333;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #4a90e2;
+        }
+
+        section {
+            padding: 50px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #4a90e2;
+            text-align: center;
+        }
+
+        #about p {
+            text-align: center;
+        }
+
+        ul {
+            list-style: square;
+            padding-left: 20px;
+        }
+
+        .project {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            section {
+                padding: 30px;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <header>
+        <h1>Deekshitha Manchala</h1>
+        <p>Java Developer | Student | Problem Solver</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate Java developer with knowledge in OOP,
+            Data Structures, and Web Development. I enjoy solving problems
+            and building efficient applications.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Java</li>
+            <li>HTML & CSS</li>
+            <li>JavaScript (Basic)</li>
+            <li>MySQL</li>
+            <li>Git & GitHub</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Student Management System</h3>
+            <p>Java based application to manage student records efficiently.</p>
+        </div>
+
+        <div class="project">
+            <h3>Responsive Login Page</h3>
+            <p>Modern login page designed using HTML and CSS.</p>
+        </div>
+
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: deekshitha@example.com</p>
+        <p>LinkedIn: linkedin.com/in/deekshitha</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Deekshitha Manchala | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
